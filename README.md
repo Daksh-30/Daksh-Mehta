@@ -59,20 +59,11 @@ I don't want to just learn how something works. I want to experiment with it, br
 
 This GitHub profile is where I'll document that journey.
 
-## 🎯 2027 Goals
-
-- [ ] Build and maintain a consistent GitHub presence.
-- [ ] Strengthen programming and DSA fundamentals.
-- [ ] Develop practical cybersecurity skills.
-- [ ] Build meaningful projects and publish them.
-- [ ] Make my first open-source contributions.
-- [ ] Learn through experimentation and collaboration.
-
 ## 🤝 Let's Connect
 
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/daksh-mehta-b5a62a283/
 - Portfolio: Coming soon
-- Email: [Add your professional email]
+- Email: itsdakshmehta@proton.me
 
 ---
 
